@@ -2,12 +2,12 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/omsalokommunikasjon",
+      "source": "/omsalokommunikasjon/",
       "destination": "/om-salo/",
       "permanent": true
     },
     {
-      "source": "/omsalokommunikasjon/",
+      "source": "/omsalokommunikasjon",
       "destination": "/om-salo/",
       "permanent": true
     },
@@ -22,12 +22,12 @@
       "permanent": true
     },
     {
-      "source": "/arkivet",
+      "source": "/arkivet/",
       "destination": "/arbeid/",
       "permanent": true
     },
     {
-      "source": "/arkivet/",
+      "source": "/arkivet",
       "destination": "/arbeid/",
       "permanent": true
     },
@@ -62,12 +62,12 @@
       "permanent": true
     },
     {
-      "source": "/personvernerklæring",
+      "source": "/personvernerklæring/",
       "destination": "/personvern/",
       "permanent": true
     },
     {
-      "source": "/personvernerklæring/",
+      "source": "/personvernerklæring",
       "destination": "/personvern/",
       "permanent": true
     },
@@ -82,12 +82,12 @@
       "permanent": true
     },
     {
-      "source": "/book-online/",
+      "source": "/book-online",
       "destination": "/kontakt/",
       "permanent": true
     },
     {
-      "source": "/book-online",
+      "source": "/book-online/",
       "destination": "/kontakt/",
       "permanent": true
     },
@@ -102,12 +102,12 @@
       "permanent": true
     },
     {
-      "source": "/kopi-av-tjenester-1",
+      "source": "/kopi-av-tjenester-1/",
       "destination": "/tjenester/",
       "permanent": true
     },
     {
-      "source": "/kopi-av-tjenester-1/",
+      "source": "/kopi-av-tjenester-1",
       "destination": "/tjenester/",
       "permanent": true
     },
@@ -132,12 +132,12 @@
       "permanent": true
     },
     {
-      "source": "/kopi-av-designtjenester-til-fastpris/",
+      "source": "/kopi-av-designtjenester-til-fastpris",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/kopi-av-designtjenester-til-fastpris",
+      "source": "/kopi-av-designtjenester-til-fastpris/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -182,12 +182,12 @@
       "permanent": true
     },
     {
-      "source": "/viagraannonse",
+      "source": "/viagraannonse/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/viagraannonse/",
+      "source": "/viagraannonse",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -212,12 +212,12 @@
       "permanent": true
     },
     {
-      "source": "/prforfifa-trofeet",
+      "source": "/prforfifa-trofeet/",
       "destination": "/arbeid/coca-cola-fifa-world-cup-trophy-tour/",
       "permanent": true
     },
     {
-      "source": "/prforfifa-trofeet/",
+      "source": "/prforfifa-trofeet",
       "destination": "/arbeid/coca-cola-fifa-world-cup-trophy-tour/",
       "permanent": true
     },
@@ -232,12 +232,12 @@
       "permanent": true
     },
     {
-      "source": "/gorkene/",
+      "source": "/gorkene",
       "destination": "/arbeid/coca-cola-norsk-relevans/",
       "permanent": true
     },
     {
-      "source": "/gorkene",
+      "source": "/gorkene/",
       "destination": "/arbeid/coca-cola-norsk-relevans/",
       "permanent": true
     },
@@ -262,12 +262,12 @@
       "permanent": true
     },
     {
-      "source": "/åretssportsbar2024",
+      "source": "/åretssportsbar2024/",
       "destination": "/arbeid/allente-lokal-pr-ressurs/",
       "permanent": true
     },
     {
-      "source": "/åretssportsbar2024/",
+      "source": "/åretssportsbar2024",
       "destination": "/arbeid/allente-lokal-pr-ressurs/",
       "permanent": true
     },
@@ -282,12 +282,12 @@
       "permanent": true
     },
     {
-      "source": "/handle",
+      "source": "/handle/",
       "destination": "/arbeid/norgesgruppen-handle/",
       "permanent": true
     },
     {
-      "source": "/handle/",
+      "source": "/handle",
       "destination": "/arbeid/norgesgruppen-handle/",
       "permanent": true
     },
@@ -302,17 +302,12 @@
       "permanent": true
     },
     {
-      "source": "/kopi-av-mcdonalds-2019",
-      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
-      "permanent": true
-    },
-    {
       "source": "/kopi-av-mcdonalds-2019/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
-      "source": "/bærekraftrapportmcd",
+      "source": "/kopi-av-mcdonalds-2019",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -322,7 +317,7 @@
       "permanent": true
     },
     {
-      "source": "/b%C3%A6rekraftrapportmcd",
+      "source": "/bærekraftrapportmcd",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -332,7 +327,7 @@
       "permanent": true
     },
     {
-      "source": "/bærekraftrapporttotalproduksjon/",
+      "source": "/b%C3%A6rekraftrapportmcd",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -342,12 +337,17 @@
       "permanent": true
     },
     {
-      "source": "/b%C3%A6rekraftrapporttotalproduksjon/",
+      "source": "/bærekraftrapporttotalproduksjon/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
       "source": "/b%C3%A6rekraftrapporttotalproduksjon",
+      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
+      "permanent": true
+    },
+    {
+      "source": "/b%C3%A6rekraftrapporttotalproduksjon/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -382,22 +382,22 @@
       "permanent": true
     },
     {
-      "source": "/index_start.htm/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/index_start.htm",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/imagescroll.htm",
+      "source": "/index_start.htm/",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/imagescroll.htm/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/imagescroll.htm",
       "destination": "/",
       "permanent": true
     },
@@ -412,18 +412,13 @@
       "permanent": true
     },
     {
-      "source": "/merkevarer/",
-      "destination": "/tjenester/",
-      "permanent": true
-    },
-    {
       "source": "/merkevarer",
       "destination": "/tjenester/",
       "permanent": true
     },
     {
-      "source": "/pages/velkommen_innhold.htm",
-      "destination": "/",
+      "source": "/merkevarer/",
+      "destination": "/tjenester/",
       "permanent": true
     },
     {
@@ -432,8 +427,8 @@
       "permanent": true
     },
     {
-      "source": "/pages/om_oss_innhold.htm",
-      "destination": "/om-salo/",
+      "source": "/pages/velkommen_innhold.htm",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -442,8 +437,8 @@
       "permanent": true
     },
     {
-      "source": "/pages/kontakt_innhold.htm",
-      "destination": "/kontakt/",
+      "source": "/pages/om_oss_innhold.htm",
+      "destination": "/om-salo/",
       "permanent": true
     },
     {
@@ -452,12 +447,17 @@
       "permanent": true
     },
     {
-      "source": "/pages/produkter_innhold.htm",
-      "destination": "/tjenester/",
+      "source": "/pages/kontakt_innhold.htm",
+      "destination": "/kontakt/",
       "permanent": true
     },
     {
       "source": "/pages/produkter_innhold.htm/",
+      "destination": "/tjenester/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/produkter_innhold.htm",
       "destination": "/tjenester/",
       "permanent": true
     },
@@ -482,18 +482,13 @@
       "permanent": true
     },
     {
-      "source": "/pages/venner_innhold.htm/",
-      "destination": "/om-salo/",
-      "permanent": true
-    },
-    {
       "source": "/pages/venner_innhold.htm",
       "destination": "/om-salo/",
       "permanent": true
     },
     {
-      "source": "/post/king-of-entertainment-strømme-og-tv-leverandøren-allente-velger-salo/",
-      "destination": "/perspektiver/king-of-entertainment-allente-velger-salo/",
+      "source": "/pages/venner_innhold.htm/",
+      "destination": "/om-salo/",
       "permanent": true
     },
     {
@@ -502,12 +497,17 @@
       "permanent": true
     },
     {
-      "source": "/en/post/king-of-entertainment-strømme-og-tv-leverandøren-allente-velger-salo",
+      "source": "/post/king-of-entertainment-strømme-og-tv-leverandøren-allente-velger-salo/",
       "destination": "/perspektiver/king-of-entertainment-allente-velger-salo/",
       "permanent": true
     },
     {
       "source": "/en/post/king-of-entertainment-strømme-og-tv-leverandøren-allente-velger-salo/",
+      "destination": "/perspektiver/king-of-entertainment-allente-velger-salo/",
+      "permanent": true
+    },
+    {
+      "source": "/en/post/king-of-entertainment-strømme-og-tv-leverandøren-allente-velger-salo",
       "destination": "/perspektiver/king-of-entertainment-allente-velger-salo/",
       "permanent": true
     },
@@ -532,12 +532,12 @@
       "permanent": true
     },
     {
-      "source": "/post/vi-knytter-til-oss-isak-ramsvik-som-innholdsprodusent",
+      "source": "/post/vi-knytter-til-oss-isak-ramsvik-som-innholdsprodusent/",
       "destination": "/perspektiver/isak-ramsvik-innholdsprodusent/",
       "permanent": true
     },
     {
-      "source": "/post/vi-knytter-til-oss-isak-ramsvik-som-innholdsprodusent/",
+      "source": "/post/vi-knytter-til-oss-isak-ramsvik-som-innholdsprodusent",
       "destination": "/perspektiver/isak-ramsvik-innholdsprodusent/",
       "permanent": true
     },
@@ -552,17 +552,12 @@
       "permanent": true
     },
     {
-      "source": "/post/ikke-spar-det-til-arendalsuka",
-      "destination": "/perspektiver/ikke-spar-det-til-arendalsuka/",
-      "permanent": true
-    },
-    {
       "source": "/post/ikke-spar-det-til-arendalsuka/",
       "destination": "/perspektiver/ikke-spar-det-til-arendalsuka/",
       "permanent": true
     },
     {
-      "source": "/en/post/ikke-spar-det-til-arendalsuka/",
+      "source": "/post/ikke-spar-det-til-arendalsuka",
       "destination": "/perspektiver/ikke-spar-det-til-arendalsuka/",
       "permanent": true
     },
@@ -572,12 +567,17 @@
       "permanent": true
     },
     {
-      "source": "/post/influerer-influenseren",
-      "destination": "/perspektiver/influerer-influenseren/",
+      "source": "/en/post/ikke-spar-det-til-arendalsuka/",
+      "destination": "/perspektiver/ikke-spar-det-til-arendalsuka/",
       "permanent": true
     },
     {
       "source": "/post/influerer-influenseren/",
+      "destination": "/perspektiver/influerer-influenseren/",
+      "permanent": true
+    },
+    {
+      "source": "/post/influerer-influenseren",
       "destination": "/perspektiver/influerer-influenseren/",
       "permanent": true
     },
@@ -592,12 +592,12 @@
       "permanent": true
     },
     {
-      "source": "/post/verktøyene-endrer-seg-menneskene-er-de-samme/",
+      "source": "/post/verktøyene-endrer-seg-menneskene-er-de-samme",
       "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
       "permanent": true
     },
     {
-      "source": "/post/verktøyene-endrer-seg-menneskene-er-de-samme",
+      "source": "/post/verktøyene-endrer-seg-menneskene-er-de-samme/",
       "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
       "permanent": true
     },
@@ -612,17 +612,12 @@
       "permanent": true
     },
     {
-      "source": "/post/verkt%C3%B8yene-endrer-seg-menneskene-er-de-samme",
-      "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
-      "permanent": true
-    },
-    {
       "source": "/post/verkt%C3%B8yene-endrer-seg-menneskene-er-de-samme/",
       "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
       "permanent": true
     },
     {
-      "source": "/en/post/verkt%C3%B8yene-endrer-seg-menneskene-er-de-samme/",
+      "source": "/post/verkt%C3%B8yene-endrer-seg-menneskene-er-de-samme",
       "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
       "permanent": true
     },
@@ -632,12 +627,17 @@
       "permanent": true
     },
     {
-      "source": "/post/bildets-makt",
-      "destination": "/perspektiver/bildets-makt/",
+      "source": "/en/post/verkt%C3%B8yene-endrer-seg-menneskene-er-de-samme/",
+      "destination": "/perspektiver/verktoyene-endrer-seg-menneskene-er-de-samme/",
       "permanent": true
     },
     {
       "source": "/post/bildets-makt/",
+      "destination": "/perspektiver/bildets-makt/",
+      "permanent": true
+    },
+    {
+      "source": "/post/bildets-makt",
       "destination": "/perspektiver/bildets-makt/",
       "permanent": true
     },
@@ -652,12 +652,12 @@
       "permanent": true
     },
     {
-      "source": "/post/det-rører-seg-rundt-pollen/",
+      "source": "/post/det-rører-seg-rundt-pollen",
       "destination": "/perspektiver/det-rorer-seg-rundt-pollen/",
       "permanent": true
     },
     {
-      "source": "/post/det-rører-seg-rundt-pollen",
+      "source": "/post/det-rører-seg-rundt-pollen/",
       "destination": "/perspektiver/det-rorer-seg-rundt-pollen/",
       "permanent": true
     },
@@ -682,12 +682,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/det-r%C3%B8rer-seg-rundt-pollen/",
+      "source": "/en/post/det-r%C3%B8rer-seg-rundt-pollen",
       "destination": "/perspektiver/det-rorer-seg-rundt-pollen/",
       "permanent": true
     },
     {
-      "source": "/en/post/det-r%C3%B8rer-seg-rundt-pollen",
+      "source": "/en/post/det-r%C3%B8rer-seg-rundt-pollen/",
       "destination": "/perspektiver/det-rorer-seg-rundt-pollen/",
       "permanent": true
     },
@@ -702,12 +702,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/flere-kvinner-enn-menn-ai-mikrobrikker-og-slankemedisiner",
+      "source": "/en/post/flere-kvinner-enn-menn-ai-mikrobrikker-og-slankemedisiner/",
       "destination": "/perspektiver/flere-kvinner-enn-menn-ai-mikrobrikker-slankemedisiner/",
       "permanent": true
     },
     {
-      "source": "/en/post/flere-kvinner-enn-menn-ai-mikrobrikker-og-slankemedisiner/",
+      "source": "/en/post/flere-kvinner-enn-menn-ai-mikrobrikker-og-slankemedisiner",
       "destination": "/perspektiver/flere-kvinner-enn-menn-ai-mikrobrikker-slankemedisiner/",
       "permanent": true
     },
@@ -752,12 +752,12 @@
       "permanent": true
     },
     {
-      "source": "/post/weng-b%C3%B8r-slippe-%C3%A5-v%C3%A6re-very-demure",
+      "source": "/post/weng-b%C3%B8r-slippe-%C3%A5-v%C3%A6re-very-demure/",
       "destination": "/perspektiver/weng-bor-slippe-a-vaere-very-demure/",
       "permanent": true
     },
     {
-      "source": "/post/weng-b%C3%B8r-slippe-%C3%A5-v%C3%A6re-very-demure/",
+      "source": "/post/weng-b%C3%B8r-slippe-%C3%A5-v%C3%A6re-very-demure",
       "destination": "/perspektiver/weng-bor-slippe-a-vaere-very-demure/",
       "permanent": true
     },
@@ -802,18 +802,13 @@
       "permanent": true
     },
     {
-      "source": "/en/post/g%C3%A5r-norske-medier-i-ai-fella/",
-      "destination": "/perspektiver/gar-norske-medier-i-ai-fella/",
-      "permanent": true
-    },
-    {
       "source": "/en/post/g%C3%A5r-norske-medier-i-ai-fella",
       "destination": "/perspektiver/gar-norske-medier-i-ai-fella/",
       "permanent": true
     },
     {
-      "source": "/post/kommunikasjonsdirektøren-i-konsernledelsen/",
-      "destination": "/perspektiver/kommunikasjonsdirektoren-i-konsernledelsen/",
+      "source": "/en/post/g%C3%A5r-norske-medier-i-ai-fella/",
+      "destination": "/perspektiver/gar-norske-medier-i-ai-fella/",
       "permanent": true
     },
     {
@@ -822,7 +817,7 @@
       "permanent": true
     },
     {
-      "source": "/en/post/kommunikasjonsdirektøren-i-konsernledelsen",
+      "source": "/post/kommunikasjonsdirektøren-i-konsernledelsen/",
       "destination": "/perspektiver/kommunikasjonsdirektoren-i-konsernledelsen/",
       "permanent": true
     },
@@ -832,7 +827,7 @@
       "permanent": true
     },
     {
-      "source": "/post/kommunikasjonsdirekt%C3%B8ren-i-konsernledelsen",
+      "source": "/en/post/kommunikasjonsdirektøren-i-konsernledelsen",
       "destination": "/perspektiver/kommunikasjonsdirektoren-i-konsernledelsen/",
       "permanent": true
     },
@@ -842,7 +837,7 @@
       "permanent": true
     },
     {
-      "source": "/en/post/kommunikasjonsdirekt%C3%B8ren-i-konsernledelsen/",
+      "source": "/post/kommunikasjonsdirekt%C3%B8ren-i-konsernledelsen",
       "destination": "/perspektiver/kommunikasjonsdirektoren-i-konsernledelsen/",
       "permanent": true
     },
@@ -852,12 +847,17 @@
       "permanent": true
     },
     {
-      "source": "/post/er-svulstige-støtteerklæringer-løsningen/",
-      "destination": "/perspektiver/redaksjonelle-medier-svulstige-stotteerklaeringer/",
+      "source": "/en/post/kommunikasjonsdirekt%C3%B8ren-i-konsernledelsen/",
+      "destination": "/perspektiver/kommunikasjonsdirektoren-i-konsernledelsen/",
       "permanent": true
     },
     {
       "source": "/post/er-svulstige-støtteerklæringer-løsningen",
+      "destination": "/perspektiver/redaksjonelle-medier-svulstige-stotteerklaeringer/",
+      "permanent": true
+    },
+    {
+      "source": "/post/er-svulstige-støtteerklæringer-løsningen/",
       "destination": "/perspektiver/redaksjonelle-medier-svulstige-stotteerklaeringer/",
       "permanent": true
     },
@@ -882,12 +882,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/er-svulstige-st%C3%B8tteerkl%C3%A6ringer-l%C3%B8sningen",
+      "source": "/en/post/er-svulstige-st%C3%B8tteerkl%C3%A6ringer-l%C3%B8sningen/",
       "destination": "/perspektiver/redaksjonelle-medier-svulstige-stotteerklaeringer/",
       "permanent": true
     },
     {
-      "source": "/en/post/er-svulstige-st%C3%B8tteerkl%C3%A6ringer-l%C3%B8sningen/",
+      "source": "/en/post/er-svulstige-st%C3%B8tteerkl%C3%A6ringer-l%C3%B8sningen",
       "destination": "/perspektiver/redaksjonelle-medier-svulstige-stotteerklaeringer/",
       "permanent": true
     },
@@ -902,12 +902,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/ikke-glem-rekkefølgen/",
+      "source": "/en/post/ikke-glem-rekkefølgen",
       "destination": "/perspektiver/ikke-glem-rekkefolgen/",
       "permanent": true
     },
     {
-      "source": "/en/post/ikke-glem-rekkefølgen",
+      "source": "/en/post/ikke-glem-rekkefølgen/",
       "destination": "/perspektiver/ikke-glem-rekkefolgen/",
       "permanent": true
     },
@@ -922,22 +922,22 @@
       "permanent": true
     },
     {
-      "source": "/en/post/ikke-glem-rekkef%C3%B8lgen",
-      "destination": "/perspektiver/ikke-glem-rekkefolgen/",
-      "permanent": true
-    },
-    {
       "source": "/en/post/ikke-glem-rekkef%C3%B8lgen/",
       "destination": "/perspektiver/ikke-glem-rekkefolgen/",
       "permanent": true
     },
     {
-      "source": "/post/3e129a41",
-      "destination": "/perspektiver/gi-deg-selv-og-historiefortellingen-din-en-dytt/",
+      "source": "/en/post/ikke-glem-rekkef%C3%B8lgen",
+      "destination": "/perspektiver/ikke-glem-rekkefolgen/",
       "permanent": true
     },
     {
       "source": "/post/3e129a41/",
+      "destination": "/perspektiver/gi-deg-selv-og-historiefortellingen-din-en-dytt/",
+      "permanent": true
+    },
+    {
+      "source": "/post/3e129a41",
       "destination": "/perspektiver/gi-deg-selv-og-historiefortellingen-din-en-dytt/",
       "permanent": true
     },
@@ -972,22 +972,22 @@
       "permanent": true
     },
     {
-      "source": "/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut/",
-      "destination": "/perspektiver/streisand-effekten/",
-      "permanent": true
-    },
-    {
       "source": "/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut",
       "destination": "/perspektiver/streisand-effekten/",
       "permanent": true
     },
     {
-      "source": "/en/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut",
+      "source": "/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut/",
       "destination": "/perspektiver/streisand-effekten/",
       "permanent": true
     },
     {
       "source": "/en/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut/",
+      "destination": "/perspektiver/streisand-effekten/",
+      "permanent": true
+    },
+    {
+      "source": "/en/post/kanskje-var-det-s%C3%A5nn-hun-s%C3%A5-ut",
       "destination": "/perspektiver/streisand-effekten/",
       "permanent": true
     },
@@ -1002,22 +1002,22 @@
       "permanent": true
     },
     {
-      "source": "/en/post/fra-tv2-voldstiltalte-gjert-ingebrigtsen-59-mener-at-pressen-ikke-tar-menneskelige-hensyn-i-sitt",
-      "destination": "/perspektiver/tar-pressen-menneskelige-hensyn/",
-      "permanent": true
-    },
-    {
       "source": "/en/post/fra-tv2-voldstiltalte-gjert-ingebrigtsen-59-mener-at-pressen-ikke-tar-menneskelige-hensyn-i-sitt/",
       "destination": "/perspektiver/tar-pressen-menneskelige-hensyn/",
       "permanent": true
     },
     {
-      "source": "/post/med-god-grunn",
-      "destination": "/perspektiver/med-god-grunn/",
+      "source": "/en/post/fra-tv2-voldstiltalte-gjert-ingebrigtsen-59-mener-at-pressen-ikke-tar-menneskelige-hensyn-i-sitt",
+      "destination": "/perspektiver/tar-pressen-menneskelige-hensyn/",
       "permanent": true
     },
     {
       "source": "/post/med-god-grunn/",
+      "destination": "/perspektiver/med-god-grunn/",
+      "permanent": true
+    },
+    {
+      "source": "/post/med-god-grunn",
       "destination": "/perspektiver/med-god-grunn/",
       "permanent": true
     },
@@ -1052,12 +1052,12 @@
       "permanent": true
     },
     {
-      "source": "/post/det-summer-godt-rundt-pollen-i-%C3%A5r-ogs%C3%A5",
+      "source": "/post/det-summer-godt-rundt-pollen-i-%C3%A5r-ogs%C3%A5/",
       "destination": "/perspektiver/det-summer-godt-rundt-pollen/",
       "permanent": true
     },
     {
-      "source": "/post/det-summer-godt-rundt-pollen-i-%C3%A5r-ogs%C3%A5/",
+      "source": "/post/det-summer-godt-rundt-pollen-i-%C3%A5r-ogs%C3%A5",
       "destination": "/perspektiver/det-summer-godt-rundt-pollen/",
       "permanent": true
     },
@@ -1112,12 +1112,12 @@
       "permanent": true
     },
     {
-      "source": "/en/omsalokommunikasjon",
+      "source": "/en/omsalokommunikasjon/",
       "destination": "/om-salo/",
       "permanent": true
     },
     {
-      "source": "/en/omsalokommunikasjon/",
+      "source": "/en/omsalokommunikasjon",
       "destination": "/om-salo/",
       "permanent": true
     },
@@ -1132,18 +1132,13 @@
       "permanent": true
     },
     {
-      "source": "/en/arkivet",
-      "destination": "/arbeid/",
-      "permanent": true
-    },
-    {
       "source": "/en/arkivet/",
       "destination": "/arbeid/",
       "permanent": true
     },
     {
-      "source": "/en/blog/",
-      "destination": "/perspektiver/",
+      "source": "/en/arkivet",
+      "destination": "/arbeid/",
       "permanent": true
     },
     {
@@ -1152,12 +1147,17 @@
       "permanent": true
     },
     {
-      "source": "/en/blog/hashtags/tipsfrasalo/",
+      "source": "/en/blog/",
       "destination": "/perspektiver/",
       "permanent": true
     },
     {
       "source": "/en/blog/hashtags/tipsfrasalo",
+      "destination": "/perspektiver/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/hashtags/tipsfrasalo/",
       "destination": "/perspektiver/",
       "permanent": true
     },
@@ -1182,12 +1182,12 @@
       "permanent": true
     },
     {
-      "source": "/en/personvernerkl%C3%A6ring",
+      "source": "/en/personvernerkl%C3%A6ring/",
       "destination": "/personvern/",
       "permanent": true
     },
     {
-      "source": "/en/personvernerkl%C3%A6ring/",
+      "source": "/en/personvernerkl%C3%A6ring",
       "destination": "/personvern/",
       "permanent": true
     },
@@ -1202,12 +1202,12 @@
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-tjenester/",
+      "source": "/en/kopi-av-tjenester",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-tjenester",
+      "source": "/en/kopi-av-tjenester/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -1232,12 +1232,12 @@
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-designtjenester-1",
+      "source": "/en/kopi-av-designtjenester-1/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-designtjenester-1/",
+      "source": "/en/kopi-av-designtjenester-1",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -1252,12 +1252,12 @@
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-design",
+      "source": "/en/kopi-av-design/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-design/",
+      "source": "/en/kopi-av-design",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -1272,22 +1272,22 @@
       "permanent": true
     },
     {
-      "source": "/en/designavannonse",
-      "destination": "/tjenester/design-og-visuell-kommunikasjon/",
-      "permanent": true
-    },
-    {
       "source": "/en/designavannonse/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/en/logodesign",
+      "source": "/en/designavannonse",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
       "source": "/en/logodesign/",
+      "destination": "/tjenester/design-og-visuell-kommunikasjon/",
+      "permanent": true
+    },
+    {
+      "source": "/en/logodesign",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
@@ -1302,22 +1302,22 @@
       "permanent": true
     },
     {
-      "source": "/en/branddevelopment",
-      "destination": "/tjenester/design-og-visuell-kommunikasjon/",
-      "permanent": true
-    },
-    {
       "source": "/en/branddevelopment/",
       "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
-      "source": "/en/merkevarelansering/",
-      "destination": "/arbeid/hvrmnnsn-merkevareutvikling/",
+      "source": "/en/branddevelopment",
+      "destination": "/tjenester/design-og-visuell-kommunikasjon/",
       "permanent": true
     },
     {
       "source": "/en/merkevarelansering",
+      "destination": "/arbeid/hvrmnnsn-merkevareutvikling/",
+      "permanent": true
+    },
+    {
+      "source": "/en/merkevarelansering/",
       "destination": "/arbeid/hvrmnnsn-merkevareutvikling/",
       "permanent": true
     },
@@ -1352,12 +1352,12 @@
       "permanent": true
     },
     {
-      "source": "/en/coca-cola-2013",
+      "source": "/en/coca-cola-2013/",
       "destination": "/arbeid/coca-cola-norsk-relevans/",
       "permanent": true
     },
     {
-      "source": "/en/coca-cola-2013/",
+      "source": "/en/coca-cola-2013",
       "destination": "/arbeid/coca-cola-norsk-relevans/",
       "permanent": true
     },
@@ -1372,17 +1372,12 @@
       "permanent": true
     },
     {
-      "source": "/en/åretssportsbar2024",
-      "destination": "/arbeid/allente-lokal-pr-ressurs/",
-      "permanent": true
-    },
-    {
       "source": "/en/åretssportsbar2024/",
       "destination": "/arbeid/allente-lokal-pr-ressurs/",
       "permanent": true
     },
     {
-      "source": "/en/%C3%A5retssportsbar2024/",
+      "source": "/en/åretssportsbar2024",
       "destination": "/arbeid/allente-lokal-pr-ressurs/",
       "permanent": true
     },
@@ -1392,12 +1387,17 @@
       "permanent": true
     },
     {
-      "source": "/en/handle/",
-      "destination": "/arbeid/norgesgruppen-handle/",
+      "source": "/en/%C3%A5retssportsbar2024/",
+      "destination": "/arbeid/allente-lokal-pr-ressurs/",
       "permanent": true
     },
     {
       "source": "/en/handle",
+      "destination": "/arbeid/norgesgruppen-handle/",
+      "permanent": true
+    },
+    {
+      "source": "/en/handle/",
       "destination": "/arbeid/norgesgruppen-handle/",
       "permanent": true
     },
@@ -1412,17 +1412,12 @@
       "permanent": true
     },
     {
-      "source": "/en/kopi-av-mcdonalds-2019/",
-      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
-      "permanent": true
-    },
-    {
       "source": "/en/kopi-av-mcdonalds-2019",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
-      "source": "/en/bærekraftrapportmcd/",
+      "source": "/en/kopi-av-mcdonalds-2019/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -1432,12 +1427,17 @@
       "permanent": true
     },
     {
-      "source": "/en/b%C3%A6rekraftrapportmcd/",
+      "source": "/en/bærekraftrapportmcd/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
       "source": "/en/b%C3%A6rekraftrapportmcd",
+      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
+      "permanent": true
+    },
+    {
+      "source": "/en/b%C3%A6rekraftrapportmcd/",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
@@ -1452,18 +1452,13 @@
       "permanent": true
     },
     {
-      "source": "/en/b%C3%A6rekraftrapporttotalproduksjon/",
-      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
-      "permanent": true
-    },
-    {
       "source": "/en/b%C3%A6rekraftrapporttotalproduksjon",
       "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
-      "source": "/en/tigerstadentotalproduksjon/",
-      "destination": "/arbeid/tigerstaden-magasin/",
+      "source": "/en/b%C3%A6rekraftrapporttotalproduksjon/",
+      "destination": "/arbeid/mcdonalds-redaksjonell-totalproduksjon/",
       "permanent": true
     },
     {
@@ -1472,12 +1467,17 @@
       "permanent": true
     },
     {
-      "source": "/en/jobs/",
-      "destination": "/kontakt/",
+      "source": "/en/tigerstadentotalproduksjon/",
+      "destination": "/arbeid/tigerstaden-magasin/",
       "permanent": true
     },
     {
       "source": "/en/jobs",
+      "destination": "/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/en/jobs/",
       "destination": "/kontakt/",
       "permanent": true
     },
@@ -1592,12 +1592,12 @@
       "permanent": true
     },
     {
-      "source": "/post/denne-saken-blir-perfekt-for-arendalsuka/",
+      "source": "/post/denne-saken-blir-perfekt-for-arendalsuka",
       "destination": "/perspektiver/",
       "permanent": true
     },
     {
-      "source": "/post/denne-saken-blir-perfekt-for-arendalsuka",
+      "source": "/post/denne-saken-blir-perfekt-for-arendalsuka/",
       "destination": "/perspektiver/",
       "permanent": true
     },
@@ -1612,12 +1612,12 @@
       "permanent": true
     },
     {
-      "source": "/post/elefanten-i-rommet",
+      "source": "/post/elefanten-i-rommet/",
       "destination": "/perspektiver/",
       "permanent": true
     },
     {
-      "source": "/post/elefanten-i-rommet/",
+      "source": "/post/elefanten-i-rommet",
       "destination": "/perspektiver/",
       "permanent": true
     },
@@ -1642,12 +1642,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/hvordan-forst%C3%A5r-du-dette-skiltet",
+      "source": "/en/post/hvordan-forst%C3%A5r-du-dette-skiltet/",
       "destination": "/perspektiver/",
       "permanent": true
     },
     {
-      "source": "/en/post/hvordan-forst%C3%A5r-du-dette-skiltet/",
+      "source": "/en/post/hvordan-forst%C3%A5r-du-dette-skiltet",
       "destination": "/perspektiver/",
       "permanent": true
     },
@@ -1662,12 +1662,12 @@
       "permanent": true
     },
     {
-      "source": "/en/post/hvordan-forstår-du-dette-skiltet",
+      "source": "/en/post/hvordan-forstår-du-dette-skiltet/",
       "destination": "/perspektiver/",
       "permanent": true
     },
     {
-      "source": "/en/post/hvordan-forstår-du-dette-skiltet/",
+      "source": "/en/post/hvordan-forstår-du-dette-skiltet",
       "destination": "/perspektiver/",
       "permanent": true
     },
@@ -1682,22 +1682,22 @@
       "permanent": true
     },
     {
-      "source": "/sv",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/sv/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/zh",
+      "source": "/sv",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/zh/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/zh",
       "destination": "/",
       "permanent": true
     },
@@ -1712,17 +1712,12 @@
       "permanent": true
     },
     {
-      "source": "/fr/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/fr",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/es/",
+      "source": "/fr/",
       "destination": "/",
       "permanent": true
     },
@@ -1732,7 +1727,7 @@
       "permanent": true
     },
     {
-      "source": "/da/",
+      "source": "/es/",
       "destination": "/",
       "permanent": true
     },
@@ -1742,17 +1737,22 @@
       "permanent": true
     },
     {
+      "source": "/da/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/en/:sti(.*)",
       "destination": "/pr-agency-norway/",
       "permanent": true
     },
     {
-      "source": "/en",
+      "source": "/en/",
       "destination": "/pr-agency-norway/",
       "permanent": true
     },
     {
-      "source": "/en/",
+      "source": "/en",
       "destination": "/pr-agency-norway/",
       "permanent": true
     }
