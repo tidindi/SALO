@@ -1,0 +1,87 @@
+SALO – byggefiler for salokommunikasjon.no
+==========================================
+
+Nettstedet (52 sider) genereres fra kildefilene her.
+Gjør ALLTID endringer her, aldri i de genererte HTML-filene.
+
+FILER
+  innhold.py          Forside, tjenester, 8 caser, om, kontakt,
+                      personvern, engelsk side
+  artikler.py         29 artikler under Perspektiver
+  bygg.py             Maler, JSON-LD, sidegenerering, vercel.json
+  redirects.py        311 omdirigeringer fra gamle Wix-adresser
+  verktoy.py          Bildeverktøy, se under
+  lagforhandsvisning.py  Samler alle sidene i én HTML-fil
+  salo.css            Design og typografi
+  salo.js             Klokke, visningsveksler, filtrering, skjema, video
+  bilder/             Kildebilder – ALT her publiseres
+  kilder/             Originalfiler i full oppløsning. Publiseres IKKE.
+                      Legg store originaler her, ikke i bilder/.
+  fonter/             Courier Prime, Newsreader, IBM Plex Mono
+
+SLIK BYGGER DU
+  cd bygg
+  python3 bygg.py               → skriver til /home/claude/nettsted
+  python3 verktoy.py lett       → komprimerte bilder til forhåndsvisning
+  python3 lagforhandsvisning.py → /home/claude/salo-forhandsvisning.html
+
+  Bildemappene finnes automatisk. Ingenting må flyttes.
+
+NÅR NYE BILDER LEGGES INN
+  1. python3 verktoy.py bilde <fil>        skaler til 1600 px
+  2. legg filnavn og alt-tekst i innhold.py
+  3. endres hovedbildet på en case:
+     python3 verktoy.py del <hovedbilde> del-<case>.jpg [top]
+  4. python3 bygg.py
+  5. python3 verktoy.py lett  ← MÅ kjøres, ellers blir bildene
+     tomme i forhåndsvisningen
+  6. python3 lagforhandsvisning.py
+  7. python3 verktoy.py ubrukt   rydder opp
+
+TYPOGRAFI
+  Courier Prime ufet  hero, sidetitler, seksjonsoverskrifter, navn,
+                      FAQ-spørsmål, kontaktoverskrift
+  Newsreader          brødtekst
+  IBM Plex Mono       mikroetiketter, ticker, skjema, knapper
+
+  Skala: 62 / 44 / 38 / 31 / 26 / 23 / 21 / 19 / 18,5 / 17,5 / 15,5 / 10,5
+  Blokker: 22 px over, 32 under. Seksjonsrytme 11vh.
+  Sidetopp: 5vh, deretter 3,4vh og 6vh.
+
+ARTIKKELBILDER
+  Artikler under Perspektiver kan ha to valgfrie felt:
+    "bilde":     ("fil.jpg", "alt-tekst")   ett bilde, vises som galleri
+    "delebilde": "del-fil.jpg"              og:image ved deling
+  Uten delebilde brukes del-generell.jpg. Artikler kan ha delebilde
+  uten bilde. Artikkelbildet går gjennom bildebaand, samme visning
+  som casesidene – gråtone som går til farge ved hover.
+
+DELEBILDER
+  1200x630 med sort bunnstripe. Den stripen dekker de nederste 96 px,
+  så motiv med tekst må ligge innenfor de øverste 534 px av utsnittet.
+  Kontroller alltid tekstkort i forhåndsvisningen.
+
+GALLERI
+  Celleformatet settes av casens medianformat. Bilder som avviker
+  over 28 % vises hele mot lys flate. Oddetall gir et bredt bilde
+  nederst. Ingen bildetekster, kun alt-tekster.
+
+PUBLISERING
+  Innholdet i /home/claude/nettsted legges i roten av GitHub-repoet.
+  Vercel publiserer automatisk.
+  Domene: salokommunikasjon.no uten www, adresser med skråstrek.
+  CSS og JS har versjonsmerke i adressen — last derfor alltid opp
+  både HTML-filene og assets/salo.css samtidig.
+
+TREDJEPARTER (alle omtalt i personvernerklæringen)
+  Plausible   besøksstatistikk, ingen informasjonskapsler
+  Formspree   kontaktskjema, endepunkt xqpzzpql
+  Vimeo       video, lastes først ved klikk, med dnt=1
+
+GITHUB OG PUBLISERING
+  Kildefilene ligger i bygg/ i repoet tidindi/SALO. De ferdige sidene ligger
+  i roten av repoet. .vercelignore holder bygg/ utenfor nettstedet.
+  1. cd bygg && python3 bygg.py          (skriver til /home/claude/nettsted)
+  2. cp -r /home/claude/nettsted/. ..    (kopier resultatet til repo-roten)
+  3. git commit og push til main         (Vercel publiserer automatisk)
+  Byggefiler i zip trengs ikke lenger – GitHub er fasiten.
