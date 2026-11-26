@@ -501,7 +501,7 @@ CASER = [
   "kort": "Allente",
   "tittel": "Allente – lokal PR-ressurs i det norske markedet",
   "lead": "SALO har bistått Allente med PR-rådgivning, mediehåndtering, kommunikasjonsutforming og innholdsproduksjon i Norge.",
-  "kunde": "Allente", "periode": "2024–2025",
+  "kunde": "Allente", "periode": "2023–2025",
   "tjenester": "PR-rådgivning · Mediehåndtering · Lokal markedstilpasning · Tekstproduksjon · Innholdsproduksjon",
   "bransje": "TV og strømming",
   "filtre": ["Strategisk rådgivning", "PR og mediearbeid", "Tekst og redaksjonelt"],
