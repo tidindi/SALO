@@ -132,6 +132,12 @@ def bygg_regler():
     for gammel, ny in POST_KART:
         _legg(regler, "/post/" + gammel, "/perspektiver/" + ny + "/")
         _legg(regler, "/en/post/" + gammel, "/perspektiver/" + ny + "/")
+    # Artikler åpnet uten /perspektiver/ (avkortede lenker, f.eks. fra
+    # AI-svar eller kopierte adresser) sendes til riktig artikkel.
+    # Genereres fra artikkellisten, så nye artikler dekkes automatisk.
+    from artikler import ARTIKLER
+    for _a in ARTIKLER:
+        _legg(regler, "/" + _a["slug"], "/perspektiver/" + _a["slug"] + "/")
     # engelsk versjon: /en/<sti> peker samme sted som den norske
     for gammel, ny, _ in KART:
         if gammel.startswith("/pages/") or gammel.endswith(".htm"):

@@ -901,6 +901,9 @@ def bygg_404():
         h += f'<a href="{url or "./"}"><span class="mono dim">{e(undertekst)}</span><div class="navn">{e(navn)}</div></a>'
     h += "</section>"
     h += bunn(d)
+    # Registrer feilsiden som egen hendelse i Plausible (målet «404»),
+    # med adressen som ble forsøkt.
+    h = h.replace("</body>", "<script>plausible('404',{props:{path:document.location.pathname}})</script>\n</body>", 1)
     # 404 kan vises på en hvilken som helst adresse, så alle stier må være
     # absolutte. Relative stier ville pekt inn i den ukjente mappen.
     h = re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|/|data:)([^"]*)"',
